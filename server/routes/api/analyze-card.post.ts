@@ -1,4 +1,5 @@
-import { defineHandler, useRuntimeConfig } from "nitro";
+import { defineHandler } from "nitro";
+import { useRuntimeConfig } from "nitro/runtime-config";
 import { createError, getRequestIP, readBody } from "nitro/h3";
 
 const imagePattern = /^data:image\/(?:jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/;
